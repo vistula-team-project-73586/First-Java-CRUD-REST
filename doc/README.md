@@ -13,3 +13,4 @@
 | `09-error-400-bad-request.png` | POST without email – 400 Bad Request |
 | `10-get-all-after-changes.png` | GET /api/customers after POST, PUT and DELETE |
 | `11-info.png` | GET /api/info – 200 OK |
+| `12-statistics.png` | GET /api/customers/statistics – 200 OK (after partner's Pull Request) |
