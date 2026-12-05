@@ -103,5 +103,5 @@ The API was tested with the IntelliJ IDEA HTTP Client / Postman. Screenshots are
 
 ## Pull Requests
 
-- Partner's Pull Request merged into my repository: [LINK_TO_PR_IN_MY_REPO](https://github.com/vistula-team-project-73586/First-Java-CRUD-REST/pull/1)
-- My Pull Request merged into my partner's repository: [LINK_TO_PR_IN_PARTNER_REPO](https://github.com/vistula-team-project-72865/First-Java-CRUD-REST/pull/1)
+- Partner's Pull Request merged into my repository: [Pull Request #1 (73586)](https://github.com/vistula-team-project-73586/First-Java-CRUD-REST/pull/1)
+- My Pull Request merged into my partner's repository: [Pull Request #1 (72865)](https://github.com/vistula-team-project-72865/First-Java-CRUD-REST/pull/1)
